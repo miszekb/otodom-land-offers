@@ -1,0 +1,9 @@
+{
+  "search": {
+    "maxPages": 10
+  },
+  "email": {
+    "subject": "Nowe oferty działek z ostatniego tygodnia"
+  },
+  "schedule": "0 8 * * 1"
+}

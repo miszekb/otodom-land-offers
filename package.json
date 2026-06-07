@@ -1,0 +1,17 @@
+{
+  "name": "otodom-dzialka",
+  "version": "1.0.0",
+  "description": "Scraper for otodom.pl land purchase offers",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "scrape": "node src/main.js --once",
+    "test": "node src/main.js --once"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^8.0.7",
+    "puppeteer": "^24.15.0"
+  }
+}
